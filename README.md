@@ -21,6 +21,17 @@ TUI SNMP interface monitor with identity management and concurrent dashboard eng
 brew install tonhe/tap/flo
 ```
 
+### `headsup`
+
+[![GitHub](https://img.shields.io/badge/tonhe-headsup-grey?logo=github&color=181717)](https://github.com/tonhe/headsup)
+[![Formula](https://img.shields.io/badge/Formula-headsup-grey?logo=ruby&color=FBB040&logoColor=CC342D)](/Formula/headsup.rb)
+
+Terminal UI and CLI for administering a headscale server.
+
+```sh
+brew install tonhe/tap/headsup
+```
+
 ### `nbor`
 
 [![GitHub](https://img.shields.io/badge/tonhe-nbor-grey?logo=github&color=181717)](https://github.com/tonhe/nbor)
