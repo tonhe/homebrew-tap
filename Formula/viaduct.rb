@@ -1,8 +1,8 @@
 class Viaduct < Formula
   desc "Modern traceroute with real-time terminal UI"
   homepage "https://github.com/tonhe/viaduct"
-  url "https://github.com/tonhe/viaduct/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "18dcb69a88bbb5191b906dc534b51fb8af33d67e7704ed488deb5b6f32043904"
+  url "https://github.com/tonhe/viaduct/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "7a8087b696926760e5956f51db22730008c3209ed7f4c442b2144470b890d475"
   license "MIT"
 
   depends_on "go" => :build
